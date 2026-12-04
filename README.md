@@ -4,11 +4,14 @@ This quick-start Blazor project demonstrates how to design and implement an inte
 
 ## Features
 
-* Interactive calendar interface for airfare display
-* Syncfusion Blazor Scheduler component integration
-* Responsive design for various screen sizes
-* Easy customization for different scheduling requirements
-* Real-time data binding capabilities
+- Uses the `SfSchedule` component to display airfare information in a calendar layout.
+- Configures the Scheduler in read-only mode using `Readonly="true"`.
+- Displays airfare data in the Scheduler `Month` view.
+- Uses a custom `FlightData` model with properties such as `Id`, `StartTime`, `EndTime`, `AirlineId`, and `Fare`.
+- Creates custom event content using the `EventTemplate` feature.
+- Displays fare amounts directly within Scheduler appointments.
+- Uses the `CellHeaderTemplate` to display a **Best Price** indicator for the lowest fare date.
+- Applies conditional month cell styling using the `OnRenderCell` event.
 
 ## Prerequisites
 
